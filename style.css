@@ -1,0 +1,30 @@
+button{
+color: white;
+background-color: brown;
+border: 1px;
+border-radius: 5px;
+padding-top: 10px;
+padding-bottom: 10px;
+padding-left: 40px;
+padding-right: 40px;
+margin-top: 50px;
+margin-left: 50px;
+margin-left: 50px;
+transition: 0.5s;
+
+}
+
+button:hover{
+background-color: aliceblue;
+color: blue;
+padding-top: 50px;
+
+}
+button:active{
+    background-color: black;
+    color: aliceblue;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
